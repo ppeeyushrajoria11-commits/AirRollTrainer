@@ -1,0 +1,16 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  dll:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - run: git clone --depth 1 https://github.com/bakkesmodorg/BakkesModSDK sdk
+      - run: cl /nologo /LD /MD /O2 /EHsc /std:c++17 /I sdk\include AirRollTrainer.cpp sdk\lib\pluginsdk.lib /Fe:airrolltrainer.dll
+      - uses: actions/upload-artifact@v4
+        with:
+          name: airrolltrainer
+          path: |
+            airrolltrainer.dll
+            airrolltrainer.set
