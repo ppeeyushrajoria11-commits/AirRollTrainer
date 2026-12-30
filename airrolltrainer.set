@@ -1,0 +1,12 @@
+Air Roll Trainer
+9|Freeplay only. Locked steps fall back to your highest unlocked one.
+0|Continue|art_start
+0|Step 1|art_start 1
+0|Step 2|art_start 2
+0|Step 3|art_start 3
+0|Step 4|art_start 4
+0|Step 5|art_start 5
+0|Step 6|art_start 6
+0|Stop|art_stop
+5|Tolerance (deg)|art_tolerance|3|30
+5|Hold (s)|art_hold|0.2|3
